@@ -20,9 +20,8 @@ public class Sala extends Elemento {
     }
 
     public int getAnio() {
-
         if (this.elementos.isEmpty()) {
-            return -1;
+            return 0;
         }
         int antiguo = elementos.get(0).getAnio();
         for (Elemento elemento : elementos) {
