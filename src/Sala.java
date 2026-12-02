@@ -47,9 +47,9 @@ public class Sala extends Elemento {
 
     public double getCosto() {
         double res = 0;
-            for (Elemento elemento : elementos) {
-                res += elemento.getCosto();
-            }
+        for (Elemento elemento : elementos) {
+            res += elemento.getCosto();
+        }
 
         return res;
     }
